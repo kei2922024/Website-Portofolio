@@ -49,3 +49,25 @@ figcaption{padding:.4rem .8rem;font-weight:700;font-size:.9rem}
 .row{display:grid;grid-template-columns:5.5rem 1fr;gap:.6rem;font-size:.9rem;padding:.35rem 0}.row .y{opacity:.7}
 .contact{color:#fff;font-weight:700;margin:0}.contact a{color:#fff}
 @media(max-width:780px){.row{grid-template-columns:1fr;gap:0}}
+
+/* === REVISI: kotak lebih besar, teks lebih besar, tools, contact kanan-bawah === */
+body{font-size:1.15rem}
+.stage{padding:4.5rem 1.5rem 2.5rem}
+.folder{max-width:1400px;padding:2.2rem;border-radius:34px}
+.ftabs{top:-3.3rem;left:2.2rem}.ftabs a{padding:.7rem 1.8rem;font-size:1.3rem}.ftabs .home-link{font-size:1.05rem}
+.about{grid-template-columns:340px 1fr;gap:2rem;min-height:640px}
+.nametag{font-size:1.15rem;padding:.2rem 1.2rem}
+aside h3,.info h3{font-size:1.8rem;margin:1.2rem 0 .6rem}
+.abil span{font-size:1rem;padding:.2rem .9rem}.abil.tools span{background:var(--lime);border-color:var(--lime);color:var(--deep)}
+.bubble{padding:1.3rem 1.7rem;font-size:1.15rem;min-height:140px}.bubble.big{min-height:170px;font-size:1.25rem}
+.bubble.tl{padding:1rem 1.3rem}.row{font-size:1.05rem;grid-template-columns:7rem 1fr;gap:.8rem}
+.info{display:flex;flex-direction:column}
+#contact{margin-top:auto;align-self:flex-end;text-align:right;padding-top:1.2rem}
+#contact h3{margin-top:0}.contact{font-size:1.2rem}
+.panels{gap:1.3rem}.panel{min-height:320px}.p-a{min-height:660px}.panel span{font-size:1.5rem;padding:.3rem 1.1rem}
+.ghead h2{font-size:2.4rem}.btn.sm{font-size:1rem}.gtabs button{font-size:1.05rem;padding:.5rem 1.3rem}
+.grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem}.grid.vids{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}
+figcaption{font-size:1.05rem;padding:.55rem 1rem}
+@media(max-width:780px){body{font-size:1.05rem}.folder{padding:1.2rem}.about{grid-template-columns:1fr;min-height:0}.ftabs{left:1.2rem;top:-2.9rem}
+ .ftabs a{font-size:1.05rem;padding:.55rem 1.2rem}.panel{min-height:240px}.p-a{min-height:300px}#contact{align-self:flex-end}}
+.p-c img{object-position:center 12%}
