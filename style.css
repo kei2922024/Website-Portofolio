@@ -77,3 +77,35 @@ figcaption{font-size:1.05rem;padding:.55rem 1rem}
 .cover .sub{font-family:'Permanent Marker',cursive;font-size:clamp(1.3rem,3.2vw,2.2rem);font-weight:400}
 .nametag{z-index:2}.photo img{object-position:center 15%}
 .cover .btn{justify-self:center}
+
+/* === REVISI: tombol hidup (font spidol, sticker 3D, pegas) === */
+:root{--spring:cubic-bezier(.34,1.56,.64,1)}
+.btn,.ftabs .home-link,.ftabs a{font-family:'Permanent Marker',cursive;font-weight:400;letter-spacing:.02em}
+.btn{position:relative;overflow:hidden;font-size:1.5rem;padding:.7rem 2.2rem;background:var(--olive);color:#fff;
+  box-shadow:0 6px 0 var(--deep);transition:transform .35s var(--spring),box-shadow .25s ease,background .25s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);
+  transform:translateX(-120%);transition:transform .7s ease}
+.btn:hover{transform:translateY(-4px) rotate(-2deg) scale(1.07);box-shadow:0 10px 0 var(--deep);background:#8aad3c}
+.btn:hover::after{transform:translateX(120%)}
+.btn:active{transform:translateY(4px) scale(.96);box-shadow:0 1px 0 var(--deep);transition-duration:.08s}
+.cover .btn{animation:bob 2.6s ease-in-out infinite}.cover .btn:hover{animation:none}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.btn.sm{font-size:1.15rem;padding:.45rem 1.3rem;box-shadow:0 4px 0 var(--deep)}
+.btn.sm:hover{box-shadow:0 7px 0 var(--deep);transform:translateY(-3px) rotate(-2deg) scale(1.06)}
+.btn.sm .ar{display:inline-block;transition:transform .35s var(--spring)}.btn.sm:hover .ar{transform:translateX(-6px)}
+.ftabs .home-link{align-self:center;margin-left:auto;background:var(--lime);color:var(--deep);border-radius:99px;padding:.35rem 1.3rem;font-size:1.15rem;
+  box-shadow:0 4px 0 var(--olive);transition:transform .35s var(--spring),box-shadow .25s,background .25s}
+.ftabs .home-link:hover{transform:translateY(-3px) rotate(2deg) scale(1.08);box-shadow:0 7px 0 var(--olive);background:#e6ee86}
+.ftabs .home-link:active{transform:translateY(3px) scale(.95);box-shadow:0 1px 0 var(--olive);transition-duration:.08s}
+.ftabs a:not(.home-link){transition:transform .3s var(--spring),background .25s}.ftabs a:not(.home-link):hover{transform:translateY(-4px)}
+.gtabs button{transition:transform .3s var(--spring),background .25s,color .25s}.gtabs button:hover{transform:translateY(-3px) scale(1.06)}.gtabs button:active{transform:scale(.95)}
+.arrow{transition:transform .3s var(--spring),background .25s}.arrow:hover{transform:scale(1.15);background:var(--olive)}
+.btn:focus-visible,.ftabs a:focus-visible,.gtabs button:focus-visible,.arrow:focus-visible{outline:3px dashed var(--deep);outline-offset:3px}
+/* transisi halaman yang halus */
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.cover>*,#p-about,#p-content,.ghead,.gtabs,#gbody{animation:up .55s ease both}
+.cover>*:nth-child(2){animation-delay:.08s}.cover>*:nth-child(3){animation-delay:.16s}.cover>*:nth-child(4){animation-delay:.24s}
+.panel{animation:up .6s var(--spring) both}.p-e{animation-delay:.1s}.p-a{animation-delay:.2s}
+.grid figure{animation:up .5s ease both}.grid figure:nth-child(2){animation-delay:.05s}.grid figure:nth-child(3){animation-delay:.1s}.grid figure:nth-child(4){animation-delay:.15s}
+.grid figure img{transition:transform .5s ease}.grid figure:hover img{transform:scale(1.04)}.grid figure{overflow:hidden}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
