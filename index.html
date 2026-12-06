@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kayla Adelia Marisha | 2D Concept Art Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Permanent+Marker&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main data-view="home" class="cover">
+  <p class="blackletter">2D Concept Art</p>
+  <h1>PORTOFOLIO</h1>
+  <p class="sub">Kayla Adelia Marisha</p>
+  <a class="btn" href="#about">Buka folder</a>
+</main>
+
+<main data-view="folder" class="stage" hidden>
+  <div class="folder">
+    <div class="ftabs">
+      <a href="#about" id="t-about">About me</a>
+      <a href="#content" id="t-content">Content</a>
+      <a href="#home" class="home-link">Cover</a>
+    </div>
+
+    <section id="p-about" class="about">
+      <aside>
+        <div class="photo" id="photo"><span class="nametag">Kayla Adelia Marisha</span><i>Foto / avatar</i></div>
+        <h3>Abilities</h3>
+        <div class="abil" id="abil"></div>
+      </aside>
+      <div class="info">
+        <div class="bubble big" id="intro"></div>
+        <div class="two">
+          <div><h3>Educate</h3><div class="bubble tl" id="edu"></div></div>
+          <div><h3>Experience</h3><div class="bubble tl" id="exp"></div></div>
+        </div>
+        <div id="contact" hidden><h3>Contact</h3><p class="contact" id="contact-links"></p></div>
+      </div>
+    </section>
+
+    <section id="p-content" hidden>
+      <div id="panels" class="panels"></div>
+      <div id="gallery" hidden>
+        <div class="ghead"><a href="#content" class="btn sm">← Kembali</a><h2 id="gtitle"></h2></div>
+        <div id="gtabs" class="gtabs"></div>
+        <div id="gbody"></div>
+      </div>
+    </section>
+
+    <a class="arrow l" id="a-prev" href="#about" aria-label="About me">‹</a>
+    <a class="arrow r" id="a-next" href="#content" aria-label="Content">›</a>
+  </div>
+</main>
+
+<div id="lb" class="lb" hidden><button aria-label="Tutup">×</button><img alt=""></div>
+<script src="script.js"></script>
+</body>
+</html>
