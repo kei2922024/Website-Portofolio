@@ -71,3 +71,9 @@ figcaption{font-size:1.05rem;padding:.55rem 1rem}
 @media(max-width:780px){body{font-size:1.05rem}.folder{padding:1.2rem}.about{grid-template-columns:1fr;min-height:0}.ftabs{left:1.2rem;top:-2.9rem}
  .ftabs a{font-size:1.05rem;padding:.55rem 1.2rem}.panel{min-height:240px}.p-a{min-height:300px}#contact{align-self:flex-end}}
 .p-c img{object-position:center 12%}
+
+/* === REVISI: cover baru, font nama, avatar === */
+.cover{background:linear-gradient(rgba(246,244,207,.4),rgba(246,244,207,.4)),url("assets/Tema/Cover Background.webp") center/cover fixed}
+.cover .sub{font-family:'Permanent Marker',cursive;font-size:clamp(1.3rem,3.2vw,2.2rem);font-weight:400}
+.nametag{z-index:2}.photo img{object-position:center 15%}
+.cover .btn{justify-self:center}

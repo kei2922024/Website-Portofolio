@@ -17,10 +17,10 @@ const TITLES = { character:'Character Making', environment:'Environment', animat
 /* === RENDER === */
 const $ = s => document.querySelector(s);
 /* === ABOUT ME === (edit di sini; kosongkan CONTACT/PHOTO kalau belum ada) */
-const PHOTO = '';  // contoh: 'assets/foto/avatar.webp'
+const PHOTO = 'assets/Tema/Avatar.webp';  // kosongkan '' kalau tidak ingin foto
 const CONTACT = { email:'Kaylamarisha234@gmail.com', instagram:'Adlyadila__' };  // instagram tanpa @
 const ABOUT = {
-  intro: ['Saya mahasiswa Desain Komunikasi Visual dengan peminatan Visual Interactive Design.',
+  intro: ['Saya saat ini adalah mahasiswa Desain Komunikasi Visual dengan peminatan Visual Interactive Design.',
           'Portofolio ini berisi karya 2D concept art saya: desain karakter, environment, dan animasi singkat.'],
   abilities: ['Character Design','Environment Design','2D Animation','Concept Art','Silhouette Study','Expression Sheet','Visual Storytelling'],
   tools: ['Ibis Paint','Clip Studio Paint','After Effects','InDesign'],
@@ -32,7 +32,7 @@ const ABOUT = {
   ],
 };
 const rows = a => a.map(r => `<div class="row"><span class="y">${r.y}</span><div><b class="red">${r.t}</b><br>${r.d}</div></div>`).join('');
-$('#intro').innerHTML = `<p><span class="red">Hello,</span> my name is Kayla Adelia Marisha.</p>` + ABOUT.intro.map(t => `<p>${t}</p>`).join('');
+$('#intro').innerHTML = `<p><span class="red">Hello,</span> nama saya Kayla Adelia Marisha.</p>` + ABOUT.intro.map(t => `<p>${t}</p>`).join('');
 $('#abil').innerHTML = ABOUT.abilities.map(t => `<span>${t}</span>`).join('');
 $('#tools').innerHTML = ABOUT.tools.map(t => `<span>${t}</span>`).join('');
 $('#edu').innerHTML = rows(ABOUT.education);
